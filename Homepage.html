@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Notflix</title>
+  <link rel="stylesheet" href="Style.css">
+</head>
+<body>
+
+  <!-- Header -->
+  <header class="site-header">
+    <div class="logo">NOTFLIX</div>
+
+    <div class="search">
+      <input type="text" id="searchInput" placeholder="Search movies..." />
+    </div>
+
+    <div class="header-right">
+      <button id="view-favs" class="btn">View Favorites</button>
+      <div class="user-info">
+        <span class="user-name">R B AKSHIT</span>
+        <span class="user-email">akshitrathodi1999@gmail.com</span>
+      </div>
+    </div>
+  </header>
+
+  <!-- Hero Section -->
+  <section id="hero" class="hero">
+    <div class="hero-content">
+      <h1 id="hero-title">Welcome to Notflix</h1>
+      <p id="hero-overview">Watch unlimited movies, TV shows, and more.</p>
+      <button class="btn">Watch Now</button>
+    </div>
+  </section>
+
+  <!-- Movie Rows -->
+  <main id="rows" class="rows">
+    <!-- JS will populate this dynamically -->
+  </main>
+
+  <!-- Modal -->
+  <div id="modal" class="modal hidden">
+    <div class="modal-content">
+      <button id="closeModal" class="close">&times;</button>
+      <img id="modalPoster" alt="Movie Poster">
+      <div>
+        <h3 id="modalTitle"></h3>
+        <p id="modalYear"></p>
+        <p id="modalOverview"></p>
+        <button id="favBtn" class="btn">Add to Favorites</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <p>© 2025 Notflix. All rights reserved.</p>
+  </footer>
+
+  <script src="java.js"></script>
+</body>
+</html>
